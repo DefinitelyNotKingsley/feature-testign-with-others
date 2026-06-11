@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# Large embeddings
+embeddings/
+models/
+*.npy
+*.pt
+*.pth
+*.ckpt
+
+# Results
+results/
+results_balanced/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+*.tmp
